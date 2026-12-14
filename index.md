@@ -1,7 +1,6 @@
 ---
 title: The Ongoing Study
 ---
-<h1 align="center">The Ongoing Study</h1>
 
 ## About Me 
 Currently exploring programming, data engineering, and software development while building my skills one project at a time.
