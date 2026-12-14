@@ -1,5 +1,5 @@
 ---
-title: The Ongoing Study
+title: Introduction
 ---
 
 ## About Me 
